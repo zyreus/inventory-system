@@ -1,0 +1,14 @@
+{
+  "name": "it-inventory-system",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "start:backend": "npm --prefix backend run start",
+    "build:frontend": "npm --prefix frontend run build",
+    "lint:frontend": "npm --prefix frontend run lint",
+    "db:migrate": "npm --prefix backend run db:migrate",
+    "check:supabase": "npm --prefix backend run check:supabase"
+  }
+}
